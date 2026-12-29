@@ -96,4 +96,4 @@ Copy the daily tasks from your track page: [Security Analyst](../tracks/security
 
 ---
 
-⬅️ [Back to the roadmap](../README.md) · 🤝 [Share your progress in the TrustPal community](https://www.skool.com/cyberseb-9645)
+⬅️ [Back to the roadmap](../README.md) · 🤝 [Share your progress in the Cybersecurity with Seb community](https://www.skool.com/cyberseb-9645)

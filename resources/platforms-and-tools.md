@@ -58,7 +58,7 @@ Prices and free plans change, so check each site before you sign up.
 
 **Free alternative:** job boards, a spreadsheet and a mock interview with a friend.
 
-### TrustPal community 🆓
+### Cybersecurity with Seb community 🆓
 
 [skool.com/cyberseb-9645](https://www.skool.com/cyberseb-9645) · A private group for beginners, with hands-on practice, certification support and project feedback.
 
@@ -232,4 +232,4 @@ Prices and free plans change, so check each site before you sign up.
 
 ---
 
-⬅️ [Back to the roadmap](../README.md) · 🧰 [Open-source tools](../TOOLS.md) · 🤝 [TrustPal community](https://www.skool.com/cyberseb-9645)
+⬅️ [Back to the roadmap](../README.md) · 🧰 [Open-source tools](../TOOLS.md) · 🤝 [Cybersecurity with Seb community](https://www.skool.com/cyberseb-9645)

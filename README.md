@@ -28,10 +28,10 @@ You don't need a degree, a paid course or a powerful laptop to start. You need a
 ## 🤝 Community & accountability
 
 <p>
-  <a href="https://www.skool.com/cyberseb-9645"><img src="https://img.shields.io/badge/Join-TrustPal%20on%20Skool-black?style=for-the-badge" alt="Join the TrustPal community on Skool"/></a>
+  <a href="https://www.skool.com/cyberseb-9645"><img src="https://img.shields.io/badge/Join-Cybersecurity%20with%20Seb%20on%20Skool-black?style=for-the-badge" alt="Join the Cybersecurity with Seb community on Skool"/></a>
 </p>
 
-It's easier to keep going when someone notices. Join the **[TrustPal Skool community](https://www.skool.com/cyberseb-9645)**, say hello and post your progress on Days 30, 60 and 90. It's currently free to join and optional. The whole roadmap works without it.
+It's easier to keep going when someone notices. Join the **[Cybersecurity with Seb community on Skool](https://www.skool.com/cyberseb-9645)**, say hello and post your progress on Days 30, 60 and 90. It's currently free to join and optional. The whole roadmap works without it.
 
 ## 🧭 How this roadmap works
 
@@ -124,7 +124,7 @@ Games are a low-pressure way to build instincts before, and alongside, real tool
 | [Unifeyn](https://unifeyn.app/?utm_source=github&utm_medium=cybersecurity-beginner-roadmap&utm_content=readme) | Turn your notes into quizzes and flashcards | Catch-up days and Day 86 | 🔓 |
 | [JoinMorrow](https://joinmorrow.app/?utm_source=github&utm_medium=cybersecurity-beginner-roadmap&utm_content=readme) | Find live roles, see your skill gaps and practise interviews | Days 82 and 88 | 🔓 |
 
-> **Disclosure:** Breach City, Unifeyn, JoinMorrow and the TrustPal community are built or run by the author of this roadmap. They're optional. Every step that uses one can be done with a free alternative.
+> **Disclosure:** Breach City, Unifeyn, JoinMorrow and the Cybersecurity with Seb community are built or run by the author of this roadmap. They're optional. Every step that uses one can be done with a free alternative.
 
 ## 🤝 Contributing
 
@@ -136,4 +136,4 @@ Only test systems you **own** or have **written permission** to test. Every lab 
 
 ---
 
-<p align="center">Created by <a href="https://github.com/sebeaguele">Seb (cyberseb)</a> · <a href="https://twitter.com/cyberseb_">@cyberseb_</a> · <a href="https://www.skool.com/cyberseb-9645">TrustPal community</a> · ⭐ Star this repo if it helps you</p>
+<p align="center">Created by <a href="https://github.com/sebeaguele">Seb (cyberseb)</a> · <a href="https://twitter.com/cyberseb_">@cyberseb_</a> · <a href="https://www.skool.com/cyberseb-9645">Cybersecurity with Seb community</a> · ⭐ Star this repo if it helps you</p>

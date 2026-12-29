@@ -94,7 +94,7 @@ Answer out loud, without searching. Four out of six means you're ready for Phase
 
 ## Share your Day 30 progress
 
-**Post your Day 30 repo in the [TrustPal Skool community](https://www.skool.com/cyberseb-9645) for peer feedback.** Say what was hardest, because someone else is stuck on it too.
+**Post your Day 30 repo in the [Cybersecurity with Seb community on Skool](https://www.skool.com/cyberseb-9645) for peer feedback.** Say what was hardest, because someone else is stuck on it too.
 
 ## Resources used here
 

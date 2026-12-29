@@ -91,7 +91,7 @@
 
 ## Share your Day 60 progress
 
-**Post your best mini-project in the [TrustPal Skool community](https://www.skool.com/cyberseb-9645).** Ask one question: "Would you interview someone with this?"
+**Post your best mini-project in the [Cybersecurity with Seb community on Skool](https://www.skool.com/cyberseb-9645).** Ask one question: "Would you interview someone with this?"
 
 ## Resources used here
 

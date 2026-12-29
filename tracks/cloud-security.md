@@ -117,4 +117,4 @@
 
 ⬅️ [Phase 3: Specialization & Career](../phases/phase-3-specialization-and-career.md) · [Back to the roadmap](../README.md)
 
-Share your capstone in the [TrustPal Skool community](https://www.skool.com/cyberseb-9645).
+Share your capstone in the [Cybersecurity with Seb community on Skool](https://www.skool.com/cyberseb-9645).
