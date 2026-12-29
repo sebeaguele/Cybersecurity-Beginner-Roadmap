@@ -31,7 +31,7 @@ You don't need a degree, a paid course or a powerful laptop to start. You need a
   <a href="https://www.skool.com/cyberseb-9645"><img src="https://img.shields.io/badge/Join-TrustPal%20on%20Skool-black?style=for-the-badge" alt="Join the TrustPal community on Skool"/></a>
 </p>
 
-It's easier to keep going when someone notices. Join the **[TrustPal Skool community](https://www.skool.com/cyberseb-9645)**, say hello and post your progress on Days 30, 60 and 90. It's optional, and the whole roadmap works without it.
+It's easier to keep going when someone notices. Join the **[TrustPal Skool community](https://www.skool.com/cyberseb-9645)**, say hello and post your progress on Days 30, 60 and 90. It's currently free to join and optional. The whole roadmap works without it.
 
 ## 🧭 How this roadmap works
 

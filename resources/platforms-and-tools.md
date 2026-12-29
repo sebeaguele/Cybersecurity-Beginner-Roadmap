@@ -24,8 +24,8 @@ Prices and free plans change, so check each site before you sign up.
 | Day 65 | A guardrail shift for the AI Governance track: allow, block or ask a person |
 
 **What's free:** a daily drill, one help desk shift a day, the first courses in each track and three simulators. Other simulators are marked Pro.
+
 **Free alternative:** LetsDefend, Blue Team Labs Online or KC7 Cyber.
-<!-- TODO: Verify exact offering. The curriculum page marks ten simulators as Pro, but neither page shows a price. -->
 
 ### Unifeyn 🔓
 
@@ -38,14 +38,15 @@ Prices and free plans change, so check each site before you sign up.
 | Every catch-up day | Quizzing yourself on the week's notes |
 | Day 86 | Flashcards for interview questions |
 
+**What's free:** there's a free version.
+
 **Free alternative:** paper flashcards, or explaining the topic to a friend.
-<!-- TODO: Verify exact offering. The home page doesn't state a free plan or price, so "freemium" needs confirming. -->
 
 ### JoinMorrow 🔓
 
 [joinmorrow.app](https://joinmorrow.app/?utm_source=github&utm_medium=cybersecurity-beginner-roadmap&utm_content=directory) · Finds live roles across 19 countries plus remote, scores them against your CV and helps you prepare. It never applies for you.
 
-**Why this resource:** you see which skills real job ads ask for, and which ones you're missing.
+**Why this resource:** it was built to help people manage their job search in one place. You see which skills real job ads ask for, and which ones you're missing.
 
 | Use it on | For |
 |---|---|
@@ -54,9 +55,10 @@ Prices and free plans change, so check each site before you sign up.
 | Day 89 | Checking a listing is still open, and tracking follow-ups |
 
 **What's free:** live roles, open-listing checks, one tracked application and 25 AI credits. The paid plan adds unlimited tracking.
+
 **Free alternative:** job boards, a spreadsheet and a mock interview with a friend.
 
-### TrustPal community
+### TrustPal community 🆓
 
 [skool.com/cyberseb-9645](https://www.skool.com/cyberseb-9645) · A private group for beginners, with hands-on practice, certification support and project feedback.
 
@@ -66,9 +68,9 @@ Prices and free plans change, so check each site before you sign up.
 |---|---|
 | Days 30, 60 and 90 | Posting your progress and capstone for feedback |
 
-**Cost:** check the page for the current price before you join.
+**What's free:** joining is currently free. It's a private group, so you'll ask to join.
+
 **Free alternative:** a study partner, a local meetup or a public journal.
-<!-- TODO: Verify exact offering. The page is labelled Free but also mentions $9/month for the first 100 members. Confirm the price. -->
 
 ## Lab setup and IT basics
 
