@@ -116,6 +116,14 @@ Games are a low-pressure way to build instincts before, and alongside, real tool
 - **[Platforms and resources](resources/platforms-and-tools.md):** everything used in the plan, with its cost and why it's here
 - **[Open-source tools](TOOLS.md):** trusted tools with their difficulty level and first steps
 
+### Tools from the author
+
+| Tool | Use it to | When | Cost |
+|---|---|---|---|
+| [Breach City](https://breachcity.io/?utm_source=github&utm_medium=cybersecurity-beginner-roadmap&utm_content=readme) | Practise help desk, incident and AI guardrail decisions | Days 6 and 28, then in three tracks | 🔓 |
+| [Unifeyn](https://unifeyn.app/?utm_source=github&utm_medium=cybersecurity-beginner-roadmap&utm_content=readme) | Turn your notes into quizzes and flashcards | Catch-up days and Day 86 | 🔓 |
+| [JoinMorrow](https://joinmorrow.app/?utm_source=github&utm_medium=cybersecurity-beginner-roadmap&utm_content=readme) | Find live roles, see your skill gaps and practise interviews | Days 82 and 88 | 🔓 |
+
 > **Disclosure:** Breach City, Unifeyn, JoinMorrow and the TrustPal community are built or run by the author of this roadmap. They're optional. Every step that uses one can be done with a free alternative.
 
 ## 🤝 Contributing
