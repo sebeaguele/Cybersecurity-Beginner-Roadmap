@@ -24,6 +24,7 @@ You don't need a degree or paid courses to start. You need about **1 to 2 hours 
  Foundations (Days 1–30)  ──►  Pick a path (Days 31–90)  ──►  Prove it (portfolio + cert)
                                  ├─ 🔵 Defensive (SOC, detection, incident response)
                                  └─ ☁️ Cloud & Identity
+ Focus modules (add any time):  🌐 Networking · 🎯 Threat management · 🤖 AI security
  Next level (after Day 90):  🏗️ Security Engineering
 ```
 
@@ -47,6 +48,8 @@ You don't need a degree or paid courses to start. You need about **1 to 2 hours 
 | 5 | Capture your own traffic and open a website while recording | 🆓🧪 [Wireshark](https://www.wireshark.org/) |
 | 6 | Scan your own lab VM and see which ports are open | 🆓🧪 [Nmap](https://nmap.org/book/man.html) |
 | 7 | **Journal:** Write up what you saw in Wireshark and Nmap | Your GitHub |
+
+> 🌐 **New to networking?** Day 4 moves fast. The [7-day Networking Basics module](paths/NETWORKING-BASICS.md) takes it step by step, with subnet practice and a firewall lab.
 
 ### Week 2: Core security concepts
 **Outcome:** You can explain the CIA triad, common attacks and how they're defended.
@@ -90,7 +93,21 @@ You don't need a degree or paid courses to start. You need about **1 to 2 hours 
 | 28 | Scan a container image for vulnerabilities | 🆓🧪 [Trivy](https://github.com/aquasecurity/trivy) |
 | 29–30 | **Capstone:** Publish a "30 Days of Cyber" summary repo and choose your path | Your GitHub + LinkedIn |
 
+> 🤖 **Enjoyed Day 27?** Go further with the [2-week AI Security module](paths/AI-SECURITY.md).
+
 ✅ **After Day 30:** you'll have a home lab, a working SIEM, hands-on writeups and a public portfolio.
+
+---
+
+## 🧩 Focus modules
+
+Short modules that fit around any path. Each one has daily tasks, labs, a self-check and a portfolio project.
+
+| Module | Length | Best time | You'll be able to |
+|---|---|---|---|
+| 🌐 **[Networking Basics](paths/NETWORKING-BASICS.md)** | 7 days | With or after Week 1 | Explain and capture what happens when you open a website |
+| 🎯 **[Cybersecurity Threat Management](paths/THREAT-MANAGEMENT.md)** | 2 weeks | After Day 30 | Rank vulnerabilities, build a risk register and run a tabletop exercise |
+| 🤖 **[AI Security](paths/AI-SECURITY.md)** | 2 weeks | After Day 30 | Attack an AI app in a lab, scan a model and design safer limits |
 
 ---
 

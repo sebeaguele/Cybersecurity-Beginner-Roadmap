@@ -36,7 +36,7 @@
 
 | # | Topic | 🧪 Do this | ✅ Done when | Learn |
 |---|---|---|---|---|
-| 1 | Networking: TCP, UDP, HTTP, TLS, DNS | Capture one visit to your app over HTTPS | You can label the DNS lookup, TCP handshake and TLS handshake | [Wireshark user guide](https://www.wireshark.org/docs/wsug_html_chunked/) |
+| 1 | Networking: TCP, UDP, HTTP, TLS, DNS | Capture one visit to your app over HTTPS | You can label the DNS lookup, TCP handshake and TLS handshake | [Wireshark user guide](https://www.wireshark.org/docs/wsug_html_chunked/) · [Networking Basics](NETWORKING-BASICS.md) |
 | 2 | OS internals and permissions | Create a low-privilege user to run your app | The app runs without root and can only write where it must | [Linux Journey](https://labex.io/linuxjourney) |
 | 3 | Processes, threads and privilege boundaries | Inspect your app's processes, user IDs and capabilities | You can explain what an attacker gains if that process is taken over | [capabilities man page](https://man7.org/linux/man-pages/man7/capabilities.7.html) |
 | 4 | Cryptography: hashing, encryption, signatures | Hash, encrypt and sign a file with OpenSSL | You can say which one gives integrity, secrecy or proof of origin | [Cryptographic Storage](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html) |
@@ -63,7 +63,7 @@
 | 12 | Broken access control and object-level authorisation | Try to read and change another user's data | Automated tests prove cross-user requests are denied | [API Security Top 10](https://owasp.org/www-project-api-security/) |
 | 13 | Rate limiting and abuse prevention | Limit your login and most expensive endpoints | A burst of requests is throttled and logged | [Denial of Service](https://cheatsheetseries.owasp.org/cheatsheets/Denial_of_Service_Cheat_Sheet.html) |
 | 14 | File uploads and deserialisation | Restrict type, size, name and storage location | A script disguised as an image cannot run | [File Upload](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html) · [Deserialization](https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html) |
-| 15 | AI and LLM application security | Attempt prompt injection in a lab | You can explain why model output and tool access need limits | [OWASP GenAI Security](https://genai.owasp.org/) |
+| 15 | AI and LLM application security | Attempt prompt injection in a lab | You can explain why model output and tool access need limits | [OWASP GenAI Security](https://genai.owasp.org/) · [AI Security module](AI-SECURITY.md) |
 
 **🏁 Stage project:** `02-appsec/` with 5 findings: steps to reproduce (in your own lab), impact, fix and a test that proves the fix.
 
@@ -99,7 +99,7 @@
 | 26 | Storage security | Block public access, encrypt and log your file storage | Anonymous requests fail | [S3 security best practices](https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html) |
 | 27 | Containers and Kubernetes: namespaces, RBAC | Run your app as non-root in a local cluster | A pod's service account can only do what the app needs | [kind](https://kind.sigs.k8s.io/) · [Kubernetes RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/) |
 | 28 | Infrastructure as code and policy as code | Define the deployment in Terraform and add a blocking rule | A public bucket fails the check before deployment | [Checkov](https://github.com/bridgecrewio/checkov) · [Open Policy Agent](https://www.openpolicyagent.org/docs) |
-| 29 | Vulnerability management and prioritisation | Scan your images and rank findings by exploitability and exposure | Each finding has an owner, deadline and reason | [Trivy](https://github.com/aquasecurity/trivy) · [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [EPSS](https://www.first.org/epss/) |
+| 29 | Vulnerability management and prioritisation | Scan your images and rank findings by exploitability and exposure | Each finding has an owner, deadline and reason | [Trivy](https://github.com/aquasecurity/trivy) · [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [EPSS](https://www.first.org/epss/) · [Threat Management](THREAT-MANAGEMENT.md) |
 | 30 | Endpoint hardening and EDR concepts | Collect endpoint telemetry from a lab VM | You can find a new process and its parent in your logs | [Wazuh](https://documentation.wazuh.com/current/quickstart.html) · [osquery](https://osquery.readthedocs.io/en/latest/) |
 | 31 | Secure configuration baselines | Check a host and cloud account against a benchmark | You've fixed the top findings and documented exceptions | [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks) · [Prowler](https://github.com/prowler-cloud/prowler) |
 

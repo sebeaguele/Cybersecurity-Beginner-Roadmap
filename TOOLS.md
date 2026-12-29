@@ -50,6 +50,23 @@ Every tool here is **open source**, **actively maintained** and **used by real s
 | [Checkov](https://github.com/bridgecrewio/checkov) | Finds misconfigurations in Terraform and other IaC | 🟡 | [Docs](https://www.checkov.io/) |
 | [CloudGoat](https://github.com/RhinoSecurityLabs/cloudgoat) | A deliberately vulnerable AWS lab | 🟡 | [README](https://github.com/RhinoSecurityLabs/cloudgoat#readme) |
 
+## 🎯 Threat Intelligence & Vulnerability Management
+
+| Tool | What it does | Level | Start here |
+|---|---|---|---|
+| [MISP](https://github.com/MISP/MISP) | Stores and shares threat intelligence between teams | 🟡 | [README](https://github.com/MISP/MISP#readme) |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Collects findings from many scanners so you can rank and track fixes | 🟡 | [README](https://github.com/DefectDojo/django-DefectDojo#readme) |
+
+## 🤖 AI Security
+
+| Tool | What it does | Level | Start here |
+|---|---|---|---|
+| [garak](https://github.com/NVIDIA/garak) | Scans language models for weaknesses such as prompt injection and data leakage | 🟡 | [User guide](https://reference.garak.ai/) |
+| [promptfoo](https://github.com/promptfoo/promptfoo) | Tests and red-teams AI apps, and can run in a pipeline | 🟡 | [README](https://github.com/promptfoo/promptfoo#readme) |
+| [PyRIT](https://github.com/microsoft/PyRIT) | Runs automated and multi-step attacks against AI systems | 🔴 | [Docs](https://microsoft.github.io/PyRIT/) |
+
+New to these? Start with the [AI Security module](paths/AI-SECURITY.md).
+
 ## 🧪 Attack Simulation (for defenders)
 
 | Tool | What it does | Level | Start here |

@@ -135,4 +135,4 @@
 
 ---
 
-⬅️ [Back to the roadmap](../README.md) · ☁️ [Cloud & Identity path](CLOUD-IDENTITY.md)
+⬅️ [Back to the roadmap](../README.md) · ☁️ [Cloud & Identity path](CLOUD-IDENTITY.md) · 🎯 [Threat Management](THREAT-MANAGEMENT.md) · 🤖 [AI Security](AI-SECURITY.md)
