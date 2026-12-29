@@ -43,4 +43,4 @@ Not comfortable with Git yet? Open an **Issue** with your suggestion instead. Th
 
 ## Talk to us
 
-Want to discuss an idea first, or find someone to review it? Ask in the [TrustPal Skool community](https://www.skool.com/cyberseb-9645).
+Want to discuss an idea first, or find someone to review it? Ask in the [Cybersecurity with Seb community on Skool](https://www.skool.com/cyberseb-9645).

@@ -91,4 +91,4 @@ New to these? Start with the [AI Security module](paths/AI-SECURITY.md).
 
 Want to suggest a tool? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-⬅️ [Back to the roadmap](README.md) · 🤝 [TrustPal community](https://www.skool.com/cyberseb-9645)
+⬅️ [Back to the roadmap](README.md) · 🤝 [Cybersecurity with Seb community](https://www.skool.com/cyberseb-9645)

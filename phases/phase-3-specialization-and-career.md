@@ -84,7 +84,7 @@ Each track page lists role-specific options.
 
 ## Share your Day 90 capstone
 
-**Post your capstone in the [TrustPal Skool community](https://www.skool.com/cyberseb-9645) for peer feedback, then comment on someone's Day 30 post.** Explaining things to a beginner is good interview practice.
+**Post your capstone in the [Cybersecurity with Seb community on Skool](https://www.skool.com/cyberseb-9645) for peer feedback, then comment on someone's Day 30 post.** Explaining things to a beginner is good interview practice.
 
 ## What next?
 
