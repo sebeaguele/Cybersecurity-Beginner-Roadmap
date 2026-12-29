@@ -12,8 +12,11 @@ Every tool here is **open source**, **actively maintained** and **used by real s
 |---|---|---|---|
 | [Wireshark](https://github.com/wireshark/wireshark) | Captures and inspects network traffic | 🟢 | [User guide](https://www.wireshark.org/docs/wsug_html_chunked/) |
 | [Nmap](https://github.com/nmap/nmap) | Discovers hosts and open ports | 🟢 | [Reference guide](https://nmap.org/book/man.html) |
+| [Arkime](https://github.com/arkime/arkime) | Records and searches large amounts of network traffic in a web interface | 🔴 | [Install guide](https://arkime.com/install) |
 | [Zeek](https://github.com/zeek/zeek) | Turns network traffic into searchable logs | 🟡 | [Zeek docs](https://docs.zeek.org/) |
 | [Suricata](https://github.com/OISF/suricata) | Detects threats in network traffic (IDS/IPS) | 🟡 | [Suricata docs](https://docs.suricata.io/) |
+
+> **Looking for a Wireshark alternative?** Try **Arkime** when you need to store and search traffic from a whole network. It's a server you set up, and it usually needs an OpenSearch or Elasticsearch database, so learn Wireshark first. The two work well together: find a session in Arkime, export it as a PCAP file and open it in Wireshark.
 
 ## 🔵 Detection & Monitoring (SIEM / XDR)
 
