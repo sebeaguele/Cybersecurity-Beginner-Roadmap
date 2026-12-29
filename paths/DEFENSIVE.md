@@ -2,7 +2,9 @@
 
 **Goal:** Go from "I know the basics" to **SOC-analyst ready**. By Day 90 you'll have a home SOC lab, your own detection rules, an incident report and a portfolio to show employers.
 
-**Before you start:** finish the [30-Day Foundations Track](../README.md#-the-30-day-foundations-track). You should have a Wazuh lab running.
+**Before you start:** finish the [Phase 1: Foundations](../phases/phase-1-foundations.md). You should also have a Wazuh lab running. If not, do [Days 31–32](../phases/phase-2-applied-security.md#week-5-siem-and-log-analysis) first.
+
+> **Following the 90-day roadmap?** This is the longer, 60-day version for people who want more depth. Its day numbers are its own. For the shorter plan, use the [Security Analyst](../tracks/security-analyst.md) or [SecOps](../tracks/secops.md) track.
 
 🆓 = free · 💲 = paid (optional) · 🧪 = hands-on lab
 

@@ -2,7 +2,7 @@
 
 **Goal:** Go from "I can spot an alert" to **"I can decide what matters most, explain why, and plan what to do about it"**.
 
-**When to do this:** any time after the [30-Day Foundations Track](../README.md#-the-30-day-foundations-track). It fits both paths, and it's especially useful if you're interested in risk, governance or vulnerability management roles.
+**When to do this:** any time after the [Phase 1: Foundations](../phases/phase-1-foundations.md). It fits both paths, and it's especially useful if you're interested in risk, governance or vulnerability management roles.
 
 🆓 = free · 🧪 = hands-on lab
 
@@ -42,7 +42,7 @@ Three words people mix up:
 | T2 | List Lakeside Dental's assets. Mark the three that would hurt most to lose | 🧪 Your spreadsheet |
 | T3 | Learn who attacks organisations like this and how. Pick 5 likely techniques | 🆓 [MITRE ATT&CK](https://attack.mitre.org/) · [The DFIR Report](https://thedfirreport.com/) |
 | T4 | Learn the types of threat intelligence, then browse a sharing platform's docs | 🆓 [MISP](https://github.com/MISP/MISP) |
-| T5 | Scan your own lab VM and a container image for vulnerabilities | 🆓🧪 [Trivy](https://github.com/aquasecurity/trivy) · Wazuh from Week 3 |
+| T5 | Scan your own lab VM and a container image for vulnerabilities | 🆓🧪 [Trivy](https://github.com/aquasecurity/trivy) · Wazuh from Week 5 |
 | T6 | Rank your findings using the [three questions](#-which-vulnerability-first) below | 🆓 [CVSS](https://www.first.org/cvss/) · [EPSS](https://www.first.org/epss/) · [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
 | T7 | **Journal:** Publish a one-page threat profile: top assets, likely attackers, top 5 techniques | Your GitHub |
 

@@ -2,7 +2,9 @@
 
 **Goal:** Go from "I know the basics" to **junior cloud security / IAM engineer ready**. By Day 90 you'll have secured a real cloud account, attacked and fixed vulnerable labs, written IaC guardrails and built a portfolio to show employers.
 
-**Before you start:** finish the [30-Day Foundations Track](../README.md#-the-30-day-foundations-track).
+**Before you start:** finish the [Phase 1: Foundations](../phases/phase-1-foundations.md).
+
+> **Following the 90-day roadmap?** This is the longer, 60-day version for people who want more depth. Its day numbers are its own. For the shorter plan, use the [Cloud Security](../tracks/cloud-security.md) or [IAM](../tracks/iam.md) track.
 
 🆓 = free · 💲 = paid (optional) · 🧪 = hands-on lab · 💸 = can cost money if you forget to clean up
 
@@ -134,7 +136,7 @@
 4. **Interview prep:** Practise answering "How would you secure a brand-new cloud account?" in 3 minutes
 5. **Optional certifications** (check the vendor sites for current exam versions):
    - 💲 [SC-300](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/): Microsoft identity and access
-   - 💲 [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/): Azure security engineer
+   - 💲 Microsoft SC-500: cloud and AI security engineer (replaced AZ-500, which retired on 31 August 2026)
    - 💲 [AWS Certified Security – Specialty](https://aws.amazon.com/certification/certified-security-specialty/)
    - 💲 [CCSK](https://cloudsecurityalliance.org/education/ccsk): vendor-neutral cloud security knowledge
 

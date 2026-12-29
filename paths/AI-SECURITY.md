@@ -2,7 +2,7 @@
 
 **Goal:** Go from "I've tried to trick a chatbot" to **"I can test an AI app, explain what went wrong and design safer limits around it"**.
 
-**When to do this:** any time after the [30-Day Foundations Track](../README.md#-the-30-day-foundations-track). Day 27 gives you a first taste; this module gives you the practice.
+**When to do this:** any time after the [Phase 1: Foundations](../phases/phase-1-foundations.md). Day 27 gives you a first taste; this module gives you the practice.
 
 **You need:** basic command line and a little Python. A laptop with 16 GB of RAM is comfortable for running a small model locally; with less, pick the smallest model you can find.
 
