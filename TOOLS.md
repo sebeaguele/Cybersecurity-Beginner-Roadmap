@@ -30,6 +30,8 @@ Every tool here is **open source**, **actively maintained** and **used by real s
 |---|---|---|---|
 | [CyberChef](https://github.com/gchq/CyberChef) | Decodes, encodes and analyses data in the browser | 🟢 | [Web app](https://gchq.github.io/CyberChef/) |
 | [Velociraptor](https://github.com/Velocidex/velociraptor) | Collects forensic evidence from endpoints and hunts across them | 🟡 | [Docs](https://docs.velociraptor.app/) |
+| [DFIR-IRIS](https://github.com/dfir-iris/iris-web) | Tracks incident cases, evidence and timelines | 🟡 | [README](https://github.com/dfir-iris/iris-web#readme) |
+| [Shuffle](https://github.com/Shuffle/Shuffle) | Automates security workflows (SOAR) | 🟡 | [README](https://github.com/Shuffle/Shuffle#readme) |
 | [Volatility 3](https://github.com/volatilityfoundation/volatility3) | Analyses memory dumps | 🔴 | [Docs](https://volatility3.readthedocs.io/en/stable/) |
 | [YARA](https://github.com/VirusTotal/yara) | Pattern-matches to find malware | 🟡 | [Writing rules](https://yara.readthedocs.io/en/stable/writingrules.html) |
 
@@ -57,6 +59,12 @@ Every tool here is **open source**, **actively maintained** and **used by real s
 | [MISP](https://github.com/MISP/MISP) | Stores and shares threat intelligence between teams | 🟡 | [README](https://github.com/MISP/MISP#readme) |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Collects findings from many scanners so you can rank and track fixes | 🟡 | [README](https://github.com/DefectDojo/django-DefectDojo#readme) |
 
+## 📋 Governance, Risk & Compliance
+
+| Tool | What it does | Level | Start here |
+|---|---|---|---|
+| [CISO Assistant](https://github.com/intuitem/ciso-assistant-community) | Runs risk assessments and tracks controls across many frameworks | 🟡 | [README](https://github.com/intuitem/ciso-assistant-community#readme) |
+
 ## 🤖 AI Security
 
 | Tool | What it does | Level | Start here |
@@ -79,3 +87,5 @@ New to these? Start with the [AI Security module](paths/AI-SECURITY.md).
 **How tools get on this list:** open-source licence ✅ · updated in the last 12 months ✅ · clear README and docs ✅ · used in industry ✅
 
 Want to suggest a tool? See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+⬅️ [Back to the roadmap](README.md) · 🤝 [TrustPal community](https://www.skool.com/cyberseb-9645)

@@ -2,9 +2,9 @@
 
 **Goal:** Go from "I've heard of an IP address" to **"I can explain what happens when I open a website, and prove it with a packet capture"**.
 
-**When to do this:** alongside or straight after [Week 1 of the Foundations Track](../README.md#week-1-build-your-lab-and-learn-how-computers-talk). Day 4 introduces networking in one sitting; this module gives it a full week. Already comfortable? Try the [self-check](#-self-check) first and skip ahead if you pass.
+**When to do this:** alongside [Week 2 of Phase 1](../phases/phase-1-foundations.md#week-2-networking). This module covers the same ground in more detail. Already comfortable? Try the [self-check](#-self-check) first and skip ahead if you pass.
 
-**You need:** your Ubuntu VM, plus Wireshark and Nmap from Week 1.
+**You need:** your Ubuntu VM, plus Wireshark and Nmap.
 
 🆓 = free · 🧪 = hands-on lab
 
@@ -123,7 +123,7 @@ Add a `networking/` folder to your GitHub with:
 
 > 🔒 Before publishing, remove your public IP address, Wi-Fi name and MAC addresses. Post screenshots rather than raw capture files.
 
-✅ **After this module:** you're ready for [Week 2](../README.md#week-2-core-security-concepts), and later for [network detection in the Defensive path](DEFENSIVE.md#week-8-network-detection).
+✅ **After this module:** you're ready for [Week 3](../phases/phase-1-foundations.md#week-3-windows-and-core-security), and later for [network detection in the Defensive path](DEFENSIVE.md#week-8-network-detection).
 
 ---
 
