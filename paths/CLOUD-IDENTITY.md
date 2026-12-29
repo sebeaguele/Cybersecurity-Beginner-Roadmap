@@ -142,4 +142,4 @@
 
 ---
 
-⬅️ [Back to the roadmap](../README.md) · 🔵 [Defensive path](DEFENSIVE.md)
+⬅️ [Back to the roadmap](../README.md) · 🔵 [Defensive path](DEFENSIVE.md) · 🎯 [Threat Management](THREAT-MANAGEMENT.md) · 🤖 [AI Security](AI-SECURITY.md)
